@@ -1,0 +1,31 @@
+/* Design fond d'écran du site */
+body {
+    background-image: url("../Images/fond_cube.jpg"); /* Image de fond */
+    background-size: cover; /* Redimensionner l'image */
+}
+
+/* Design du menu de navigation */
+#link {
+    border: 2px solid black; /* Bordure des onglets de navigation du site */
+    border-bottom: none; /* Sans bordure en bas des onglets */
+    padding: 10px; /* Espacement entre le texte et la bordure */
+    text-decoration: none; /* Retirer le style de base de l'hypertexte */
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; /* Style de police */
+    background-color: rgb(230, 67, 67); /* Couleur de fond des onglets */
+    color: black; /* Couleur de la police */
+}
+
+/* Cadre blanc où est afficher le contenu de la page */
+main {
+    margin-top: 10px; /* Marge entre les onglets et le cadre */
+    background-color: white; /* Couleur de fond du cadre */
+    border: 2px solid black; /* Bordure du cadre */
+}
+
+/* Design du bas de page */
+footer {
+    margin-top: 10px; /* Marge entre le cadre et le copyright */
+    background-color: white; /* COuleur de fond */
+    border: 2px solid black; /* Bordure du cadre */
+    padding: 10px; /* Espacement entre le texte et la bordure */
+}

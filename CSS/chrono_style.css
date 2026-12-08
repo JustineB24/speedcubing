@@ -1,0 +1,86 @@
+/* Titre du chrono */
+h1{
+    font-size: 60px; /* Taille de la police */
+}
+
+/* Design global des boutons */
+input {
+    padding: 15px 20px; /* Espacement entre le texte et le cadre du bouton */
+    margin-left: 10px; /* Espace entre les boutons */
+    border-radius: 30%; /* Bordure arrondie */
+    font-size: 20px; /* Taille de la police */
+    font-family: Impact; /* Style de la police */
+    border: 2px solid black; /* Bordure des boutons */
+    transition-duration: 0.4s; /* Transition entre les couleurs */
+    box-shadow: 0 12px 16px 0 rgba(0,0,0,0.24), 0 17px 50px 0 rgba(0,0,0,0.19); /* Ombre */
+}
+
+/* Bouton Start */
+#buttonStart:hover {
+    background-color: rgb(133, 207, 133); /* Couleur de fond */
+    border: 2px solid #04AA6D; /* Style de bordure */
+}
+
+/* Bouton Stop */
+#buttonStop:hover {
+    background-color: rgb(206, 98, 91); /* Couleur de fond */
+    border: 2px solid #f13030; /* Style de bordure */
+}
+
+/* Bouton Reset */
+#buttonReset:hover {
+    background-color: rgb(117, 149, 255); /* Couleur de fond */
+    border: 2px solid #3362ff; /* Style de bordure */
+}
+
+/* Bouton Save */
+#buttonSave:hover {
+    background-color: rgb(168, 168, 168); /* Couleur de fond */
+    border: 2px solid #616161; /* Style de bordure */
+}
+
+/* Contenu principal */
+main {
+    padding-bottom: 30px; /* Espacement en bas */
+}
+
+/* Chronomètre */
+#time {
+    width: 300px; /* Largeur */
+    height: 50px; /* Hauteur */
+    border: thick solid; /* Bordure */
+    line-height: 50px; /* Espacement entre les lignes du texte */
+    border-color: green orange blue red; /* Couleur de bordures */
+    background-color: rgb(204, 203, 203); /* Couleur de fond */
+    border-style: double; /* Style de bordure */
+    border-width: 20px 10px 20px 10px; /* Tailles des bordures */
+    border-radius: 20px; /* Bordure arrondi */
+    border-width: 5px; /* Taille des lignes de bordures */
+    text-align: center; /* Centre le texte */
+    margin-bottom: 20px; /* Marge en bas entre le texte et la bordure */
+    font-size: 22px; /* Taille de la police */
+}
+
+/* Titre des tableaux */
+.titre {
+    font-size: 15px; /* Taille de la police */
+    font-family: Verdana; /* Style de la police */  
+    font-weight: bold; /* Gras */
+}
+
+/* Design des tableaux */
+table {
+    border-collapse: collapse; /* Colle les cellules du tableau */
+    display: inline-block; /* Affiche en horizontal */
+    width: 45%; /* Largeur */
+    vertical-align: top; /* Aligne les tableaux avec leurs sommet */
+}
+
+/* Design des cellules du tableau */
+td {
+    text-align: center; /* Centre le texte */
+    border: 2px solid black; /* Style de bordure */
+    width: 300px;  /* Largeur */
+    height: 30px; /* Hauteur */
+    padding: 10px; /* Espacement */
+}

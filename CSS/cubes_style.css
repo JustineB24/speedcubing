@@ -1,0 +1,29 @@
+/* Titre */
+h1 {
+    font-family: Impact; /* Style de police */
+    font-size: 50px; /* Taille de la police */
+}
+
+/* Design de l'image */
+img {
+    width: 500px; /* Largeur */
+    height: 500px; /* Hauteur */
+}
+
+/* Design de la liste */
+li{
+    list-style: url('../Images/etoile.svg'); /* Lien de l'image qui remplace le point de la liste */
+    margin-top: 25px; /* Marge en haut */
+}
+
+/* Design de la liste */
+ul {
+    font-family: Impact; /* Style de police */
+    font-size: 25px; /* Taille de la police */
+}
+
+/* Lien vers chrono */
+a {
+    text-decoration: none; /* Retirer le style de base de l'hypertexte */
+    color: cornflowerblue; /* Couleur du lien */
+}

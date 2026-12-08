@@ -1,0 +1,21 @@
+/* Titre de la présentation */
+h1{
+    font-size: 60px; /* Taille de la police */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Style de la police */
+    text-align: center; /* Aligne le titre */
+}
+
+/* Marge du texte de présentation */
+#description {
+    margin: 50px;
+}
+
+/* Marge de la liste */
+li {
+    margin: 50px;
+}
+
+/* Taille du texte */
+main {
+    font-size: 20px;
+}

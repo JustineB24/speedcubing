@@ -1,0 +1,39 @@
+/* Titre de l'accueil */
+h1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; /* Change la police d'écriture */
+}
+
+/* Titre des articles */
+h3 {
+    font-family: Arial, Helvetica, sans-serif; /* Change la police d'écriture */
+}
+
+/* Date */
+.date {
+    color: grey; /* Couleur de la police */
+}
+
+/* Conteneur des articles */
+.articles-container {
+    display: flex; /* Active Flexbox */
+    justify-content: space-between; /* Espace entre les articles */
+    align-items: stretch; /* Aligne les articles en hauteur égale */
+    gap: 20px; /* Espacement entre les articles */
+}
+
+/* Design des articles */
+.article {
+    flex: 1; /* Les articles prennent une largeur égale */
+    border: 2px solid grey; /* Bordures autour des articles */
+    padding: 10px; /* Espacement */
+    font-family: 'Trebuchet MS', Arial, sans-serif; /* Change la police d'écriture */
+    color: black; /* Couleur de la police */
+    display: flex; /*Active Flexbox pour l'élément article */
+    flex-direction: column; /* Assure que le contenu interne est empilé verticalement */
+    margin: 20px; /* Marge entre les cadres */
+}
+
+/* Image */
+img {
+    width: 80%; /* Taille de l'image */
+}

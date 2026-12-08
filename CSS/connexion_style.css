@@ -1,0 +1,27 @@
+main {
+    padding-bottom: 30px; /* Espacement en bas */
+    font-family: Verdana, Geneva, Tahoma, sans-serif; /* Police d'écriture */
+}
+
+input {
+    border: 2px solid black; /* Bordure des zones de texte */
+}
+
+#connexion {
+    border: 2px solid black; /* Bordure du bouton */
+    padding: 5px; /* Espacement entre le texte et la bordure */
+    background-color: rgb(227, 227, 227); /* Couleur de fond du bouton */
+    color: black; /* Couleur de la police */
+    font-size: 15px; /* Taille de la police */
+    border-radius: 10px; /* Arrondi les bordures */
+}
+
+#inscription {
+    border: 2px solid black; /* Bordure du lien */
+    padding: 5px; /* Espacement entre le texte et la bordure */
+    text-decoration: none; /* Retirer le style de base de l'hypertexte */
+    background-color: rgb(227, 227, 227); /* Couleur de fond */
+    color: black; /* Couleur de la police */
+    font-size: 15px; /* Taille de la police */
+    border-radius: 10px; /* Arrondi les bordures */
+}
